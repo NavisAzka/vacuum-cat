@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Laporan (tidak diupload)
+laporan/
